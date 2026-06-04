@@ -1,0 +1,35 @@
+:root {
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #06070c;
+  color: #e8dfc8;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-image:
+    radial-gradient(ellipse 90% 50% at 50% -5%,  rgba(180, 140, 20, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 60% at -5% 80%,  rgba(10, 60, 30, 0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 50% at 105% 70%, rgba(10, 30, 60, 0.10) 0%, transparent 55%);
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+button { font-family: inherit; }
+p      { margin: 0; }
